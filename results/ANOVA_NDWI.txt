@@ -1,0 +1,48 @@
+              Df Sum Sq Mean Sq F value Pr(>F)    
+stage          3  3.983   1.328   190.1 <2e-16 ***
+Residuals   2259 15.774   0.007                   
+---
+Signif. codes:  
+0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = formula, data = df)
+
+$stage
+                                           diff
+Fruit_Development-Flowering          0.08658464
+Maturity-Flowering                   0.10256015
+Vegetative_Growth-Flowering          0.01882065
+Maturity-Fruit_Development           0.01597551
+Vegetative_Growth-Fruit_Development -0.06776399
+Vegetative_Growth-Maturity          -0.08373950
+                                             lwr
+Fruit_Development-Flowering          0.072766460
+Maturity-Flowering                   0.088538652
+Vegetative_Growth-Flowering          0.005869150
+Maturity-Fruit_Development           0.002827108
+Vegetative_Growth-Fruit_Development -0.079764800
+Vegetative_Growth-Maturity          -0.095973864
+                                            upr
+Fruit_Development-Flowering          0.10040282
+Maturity-Flowering                   0.11658165
+Vegetative_Growth-Flowering          0.03177216
+Maturity-Fruit_Development           0.02912391
+Vegetative_Growth-Fruit_Development -0.05576318
+Vegetative_Growth-Maturity          -0.07150513
+                                        p adj
+Fruit_Development-Flowering         0.0000000
+Maturity-Flowering                  0.0000000
+Vegetative_Growth-Flowering         0.0010982
+Maturity-Fruit_Development          0.0097751
+Vegetative_Growth-Fruit_Development 0.0000000
+Vegetative_Growth-Maturity          0.0000000
+
+# Effect Size for ANOVA (Type I)
+
+Parameter | Eta2 |       95% CI
+-------------------------------
+stage     | 0.20 | [0.18, 1.00]
+
+- One-sided CIs: upper bound fixed at [1.00].
