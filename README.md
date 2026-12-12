@@ -23,6 +23,11 @@ source("00_run_full_analysis.R")
 ```
 
 ---
+## Citation
+
+If you use this workflow, please cite:
+
+Jane Wandi Wanjira Njeru. (2026). *Avocado Integrated Phenology Workflow* (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25114887
 
 # Project Structure
 
